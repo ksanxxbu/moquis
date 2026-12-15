@@ -1,0 +1,34 @@
+# Binarios locales de Go
+/bin/
+/moquis
+/moquis.exe
+/cli
+/server
+*.test
+
+# Informes de cobertura
+coverage.out
+coverage.html
+
+# Compilación de Wails y dependencias del frontend
+/apps/desktop/build/bin/
+node_modules/
+/apps/desktop/frontend/dist/
+
+# Variables locales y plantillas compartidas
+.env
+.env.*
+!.env.example
+
+# Bases de datos locales de SQLite y archivos auxiliares
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Artefactos de pruebas y enlaces generados
+/apps/desktop/frontend/test-results/
+/apps/desktop/frontend/playwright-report/
+/apps/desktop/frontend/wailsjs/

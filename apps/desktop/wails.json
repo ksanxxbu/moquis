@@ -1,0 +1,1 @@
+{"name":"moquis","outputfilename":"moquis-desktop","frontend:install":"pnpm install --frozen-lockfile","frontend:build":"pnpm run build","frontend:dev:watcher":"pnpm run dev","frontend:dev:serverUrl":"auto","author":{"name":"Moquis"}}

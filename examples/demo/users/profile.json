@@ -1,0 +1,1 @@
+{"method":"GET","url":"{{baseURL}}/users/{{id}}","query":["lang=es","details=true"],"headers":["Accept: application/json"]}
